@@ -1,0 +1,1 @@
+export default function Sidebar(){return(<div className='w-56 bg-zinc-900 min-h-screen p-6 space-y-4 text-gray-400'><div>Compute</div><div>Storage</div><div>Database</div><div className='text-white font-semibold'>Network</div></div>)}

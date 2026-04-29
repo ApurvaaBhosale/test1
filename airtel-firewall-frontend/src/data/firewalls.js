@@ -1,0 +1,1 @@
+export const firewalls=[{name:'FW-DEL-01',zone:'Production',status:'Healthy',ports:'80,443,22'},{name:'FW-MUM-02',zone:'DMZ',status:'Down',ports:'--'},{name:'FW-BLR-03',zone:'Internal',status:'Rule Missing',ports:'22'},{name:'FW-CHN-04',zone:'Production',status:'Healing',ports:'80,443'}];

@@ -1,0 +1,1 @@
+export default function TopNavbar(){return(<div className='flex justify-between items-center px-6 py-4 bg-black border-b border-gray-800'><h1 className='text-airtelRed text-2xl font-bold'>airtel firewall</h1><div className='text-sm space-x-4 text-gray-400'>Search Notifications Profile</div></div>)}
